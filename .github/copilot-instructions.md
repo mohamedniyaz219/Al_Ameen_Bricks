@@ -1,0 +1,12 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements (React + Vite, JS, hero/navbar/mobile menu, skeleton, toast, services/products/testimonials/contact/footer).
+- [x] Scaffold the Project (Vite React template).
+- [x] Customize the Project (branding, sections, interactions).
+- [x] Install Required Extensions (none required for this stack).
+- [x] Compile the Project (npm run build).
+- [x] Create and Run Task (not needed for this project).
+- [ ] Launch the Project (pending user confirmation).
+- [x] Ensure Documentation is Complete (README updated, comments removed).
+- Work through each checklist item systematically.
+- Keep communication concise and focused.
+- Follow development best practices.
